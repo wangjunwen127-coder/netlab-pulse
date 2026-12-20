@@ -1,12 +1,14 @@
-# NetLab · Roblox 加速器
+# NetLab Pulse
 
 **预览版 v0.2.1　·　Windows x64　·　独立完整版**
 
-[下载安装包（301.9 MiB）](https://github.com/wangjunwen127-coder/wjl127/releases/download/v0.2.1/NetLab-Roblox-Accelerator-v0.2.1-Preview-Full-x64-Setup.exe)　·　[发布说明与 SHA-256](https://github.com/wangjunwen127-coder/wjl127/releases/tag/v0.2.1)　·　[使用说明](installer/NetLab-Preview.txt)
+[下载安装包（301.9 MiB）](https://github.com/wangjunwen127-coder/netlab-pulse/releases/download/v0.2.1/NetLab-Roblox-Accelerator-v0.2.1-Preview-Full-x64-Setup.exe)　·　[发布说明与 SHA-256](https://github.com/wangjunwen127-coder/netlab-pulse/releases/tag/v0.2.1)　·　[使用说明](installer/NetLab-Preview.txt)
 
-NetLab 使用 C#、WinForms 和 WebView2 管理本机 Mihomo 内核、托盘和节点来源。单文件 HTML 界面提供 Liquid Glass 动态导航，并用 Canvas 绘制 Signal Trace 上下行实时流量。
+NetLab Pulse 是独立开发的第三方 Windows 网络工具，与 Roblox Corporation 无隶属、合作或授权关系。已发布的 v0.2 系列安装包和界面仍使用原名称「NetLab · Roblox 加速器」。
 
-![首次运行的 NetLab 主页](previews/v0.2.1/home.png)
+NetLab Pulse 使用 C#、WinForms 和 WebView2 管理本机 Mihomo 内核、托盘和节点来源。单文件 HTML 界面提供 Liquid Glass 动态导航，并用 Canvas 绘制 Signal Trace 上下行实时流量。
+
+![首次运行的 NetLab 主页](previews/v0.2/home.png)
 
 ## 反馈与建议
 
@@ -15,7 +17,7 @@ NetLab 使用 C#、WinForms 和 WebView2 管理本机 Mihomo 内核、托盘和�
 
 [报告故障](https://github.com/wangjunwen127-coder/netlab-feedback/issues/new?template=bug.md) · [功能建议](https://github.com/wangjunwen127-coder/netlab-feedback/issues/new?template=feature.md) · [查看处理进度](https://github.com/wangjunwen127-coder/netlab-feedback/issues)
 
-登录 GitHub 即可提交，无需源码仓库权限。**反馈公开可见**，请勿附上订阅链接、节点、密码、原始日志、个人信息或漏洞细节。截图请先打码。
+登录 GitHub 即可在公开反馈仓库提交问题和建议。**反馈公开可见**，请勿附上订阅链接、节点、密码、原始日志、个人信息或漏洞细节。截图请先打码。
 
 ## 快速开始
 
@@ -27,7 +29,7 @@ NetLab 使用 C#、WinForms 和 WebView2 管理本机 Mihomo 内核、托盘和�
 <details>
 <summary>查看节点与订阅面板</summary>
 
-![导入节点与管理订阅](previews/v0.2.1/import.png)
+![导入节点与管理订阅](previews/v0.2/import.png)
 
 </details>
 
