@@ -1,4 +1,4 @@
-﻿NetLab · Roblox 加速器　独立完整版 预览版 v0.2
+﻿NetLab · Roblox 加速器　独立完整版 预览版 v0.2.1
 
 支持 Windows 10 22H2、Windows 11 的 x64 环境。使用这些系统内置的 .NET Framework 4.8 或更高版本。安装包带有 Microsoft WebView2 Evergreen x64 离线安装程序，检测到已有运行时会跳过安装。无需 PowerShell、开发工具、额外的计划任务或旧版 NetLab 文件夹。
 
@@ -30,3 +30,7 @@ https://developer.microsoft.com/microsoft-edge/webview2/
 English quick start
 
 This standalone x64 release bundles Mihomo, Wintun, and the WebView2 offline installer. Windows 10 22H2 or Windows 11 supplies .NET Framework 4.8 or later. Import your own trusted HTTPS subscription, YAML proxies list, Base64 data or URI list. Sources can be updated manually. Select a node or use automatic selection, then click Start. System proxy works for proxy-aware apps. For game UDP, choose a UDP-capable node and run as administrator for TUN. Do not run another active TUN at the same time. Stop acceleration to restore the system proxy. Quit via the tray before uninstalling. Uninstall preserves %LOCALAPPDATA%\NetLab\Personal. Subscription addresses use Windows DPAPI, but the local provider files contain credentials in plain text. Do not share them.
+
+反馈与建议 · GitHub Issues
+https://github.com/wangjunwen127-coder/netlab-feedback/issues/new/choose
+反馈公开可见。请勿上传订阅、密钥、原始日志或个人信息。

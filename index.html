@@ -307,6 +307,7 @@ main{overflow:auto}#dashboard{display:flex;flex-direction:column;height:var(--pa
     <div class="setting"><div><span data-t="加速器自动共存|Auto coexistence"></span><span class="caption" data-t="检测到其他加速器时使用系统代理，退出后恢复 TUN。|Use the system proxy alongside other accelerators and return to TUN when they exit."></span></div><button id="auto" class="switch" role="switch" data-tip="加速器自动共存|Auto coexistence"></button></div>
     <div class="setting"><div><span data-t="WARP 冲突保护|WARP conflict guard"></span><span class="caption" data-t="使用 TUN 时会自动断开 WARP。|WARP is disconnected while TUN is active."></span></div><span id="warpStatus"></span></div>
     <div class="setting"><div><span data-t="系统托盘|System tray"></span><span class="caption" data-t="关闭窗口后保持后台运行。双击托盘图标可重新打开。|Close to keep running. Double-click the tray icon to reopen."></span></div></div>
+    <div class="setting"><div><span data-t="问题与建议|Feedback"></span><span class="caption" data-t="反馈公开可见，请勿提交订阅、密钥或日志。|Public posts. Omit subscriptions, keys and logs."></span></div><button class="btn compact" id="feedback" style="flex-shrink:0">GitHub Issues ↗</button></div>
     <div class="setting"><button class="btn compact" id="checkSite" data-icon="globe"><span data-t="检测 Roblox 网站连接|Check Roblox website"></span></button></div>
    </div>
   </div>
@@ -314,7 +315,7 @@ main{overflow:auto}#dashboard{display:flex;flex-direction:column;height:var(--pa
 </section>
 </main>
 <footer class="flex items-center justify-between">
- <div class="flex items-center gap-2 min-w-0"><span data-icon="chip"></span><span class="truncate" id="version">Mihomo</span><span id="previewVersion" data-t="预览版 v0.2|Preview v0.2"></span><button hidden id="warning"></button></div>
+ <div class="flex items-center gap-2 min-w-0"><span data-icon="chip"></span><span class="truncate" id="version">Mihomo</span><span id="previewVersion" data-t="预览版 v0.2.1|Preview v0.2.1"></span><button hidden id="warning"></button></div>
  <button id="details" data-icon="info"><span data-t="连接详情|Connection details"></span></button>
 </footer>
 <dialog id="imports" aria-labelledby="sourceTitle">
@@ -584,6 +585,7 @@ function restart(){
  ask(state.online?t('重启代理？','Restart proxy?'):t('尝试恢复连接？','Restore connection?'),state.online?t('现有连接会短暂中断。建议在退出游戏后重启。','Active connections will be interrupted. Leave the game first.'):t('将检查本机 MihomoRun 任务并尝试启动内核。','Check the local MihomoRun task and try to start the core.'),state.online?t('重启','Restart'):t('恢复','Restore'),()=>send('restart'));
 }
 $('restart').onclick=restart;
+$('feedback').onclick=()=>send('feedback');
 $('checkSite').onclick=()=>{toast(t('正在通过当前代理访问 Roblox 网站','Checking the Roblox website through this proxy'));send('website')};
 $('mode').onclick=()=>{
  if(state.standalone){chooseMode();return}

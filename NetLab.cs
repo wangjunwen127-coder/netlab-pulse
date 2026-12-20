@@ -14,10 +14,10 @@ using Microsoft.Web.WebView2.Core;
 using Microsoft.Web.WebView2.WinForms;
 [assembly:System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.8")]
 [assembly:AssemblyTitle("Roblox 加速器 · Signal Trace")]
-[assembly:AssemblyProduct("NetLab Roblox 加速器 · 预览版 v0.2")]
-[assembly:AssemblyVersion("0.2.0.0")]
-[assembly:AssemblyFileVersion("0.2.0.0")]
-[assembly:AssemblyInformationalVersion("0.2.0-preview")]
+[assembly:AssemblyProduct("NetLab Roblox 加速器 · 预览版 v0.2.1")]
+[assembly:AssemblyVersion("0.2.1.0")]
+[assembly:AssemblyFileVersion("0.2.1.0")]
+[assembly:AssemblyInformationalVersion("0.2.1-preview")]
 
 internal sealed class Preferences
 {
@@ -212,7 +212,7 @@ internal sealed class ConsoleWindow : Form
     string Get(string key) { object v; return state.TryGetValue(key,out v) ? Convert.ToString(v) : ""; }
     bool Online { get { return Get("online")=="True"; } }
     public ConsoleWindow() {
-        Text="Roblox 加速器 · NetLab 预览版 v0.2";
+        Text="Roblox 加速器 · NetLab 预览版 v0.2.1";
         FormBorderStyle=FormBorderStyle.None;
         BackColor=Color.FromArgb(11,13,27);
         Icon=ok;
@@ -398,6 +398,11 @@ internal sealed class ConsoleWindow : Form
                 WindowState=WindowState==FormWindowState.Maximized?FormWindowState.Normal:FormWindowState.Maximized; return;
             case "drag":
                 if(WindowState==FormWindowState.Normal) { ReleaseCapture(); SendMessage(Handle,0xA1,new IntPtr(2),IntPtr.Zero); }
+                return;
+            case "feedback":
+                const string feedbackUrl="https://github.com/wangjunwen127-coder/netlab-feedback/issues/new/choose";
+                try { System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(feedbackUrl){UseShellExecute=true}); }
+                catch { try { Clipboard.SetText(feedbackUrl); Toast(T("浏览器无法打开，已复制反馈链接","Link copied. Open it in a browser."),false); } catch { Toast(feedbackUrl,true); } }
                 return;
             case "copy":
                 try {Clipboard.SetText(v); Toast(T("已复制","Copied"),false);}
