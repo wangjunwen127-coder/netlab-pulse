@@ -1,0 +1,32 @@
+﻿NetLab · Roblox 加速器　独立完整版 预览版 v0.2
+
+支持 Windows 10 22H2、Windows 11 的 x64 环境。使用这些系统内置的 .NET Framework 4.8 或更高版本。安装包带有 Microsoft WebView2 Evergreen x64 离线安装程序，检测到已有运行时会跳过安装。无需 PowerShell、开发工具、额外的计划任务或旧版 NetLab 文件夹。
+
+快速开始
+
+1. 打开程序，独立内核只监听本机。首次启动时系统代理和 TUN 保持原状。请使用自己的合法节点服务。程序不提供免费节点、不附带私人订阅，也不会自动读取便携版的节点。
+2. 点击「导入节点」。在「订阅链接」输入 HTTPS 订阅地址，或在「本地节点」粘贴节点分享链接、Base64 订阅内容、Clash/Mihomo 的 proxies 列表，也可选择 UTF-8 格式文件，最大 4 MB。完整 YAML 文件只使用其节点，单独的 proxy-providers 引用需改为直接订阅。仅导入可信内容。
+3. 在「节点」查看、搜索和固定节点，或保留自动选点。「管理来源」可手动更新订阅、移除整个来源。S1、S2 等前缀区分不同来源。导入与更新会刷新内核配置，可能中断已有连接。
+4. 回到主页，点「开启加速」并选择模式。端口代理使用 Windows 系统代理，适用于遵循代理设置的程序。需要游戏 UDP 时，请使用支持 UDP 的节点并选择 TUN。TUN 需要管理员权限，请先从托盘退出，再右键以管理员身份运行。使用 TUN 时会尝试断开 WARP。请不要同时启用多个 TUN 或系统代理。
+5. 点击「停止加速」恢复之前的代理设置。关闭窗口只是隐藏到托盘，双击托盘图标即可打开。右键退出托盘时一并关闭该程序启动的内核。重启程序后可重新选择开启加速。手动重启内核会导致短暂断开。
+6. Signal Trace 每秒从本机 Mihomo 取得速率，数字显示最新样本。波形采用约 1.25 秒的绘图缓冲，各轨独立缩放。青色为下载，紫色为上传。可切换 15、30 和 60 秒，放大、悬停或用方向键查看样本。隐藏或最小化时暂停采样。「设置」的动态效果开关和系统减少动画设置会影响动效。
+7. 代理探测是对测试地址的 HTTP 测量，不能代替游戏内延迟或实际 UDP 测试。
+
+隐私、安装与卸载
+
+数据位于 %LOCALAPPDATA%\NetLab\Personal。订阅地址用 Windows DPAPI 在当前账户下保护。Mihomo 使用的节点文件含明文连接凭据，个人资料、controller.key 和 session.json 请勿分享。控制器仅监听回环地址，使用本机随机密钥。首次运行从 38471 起选择一对空闲端口，可在控制端查看端口。卸载程序前先从托盘退出。卸载会保留个人配置和缓存，若需完全清除，请在退出并卸载后自行删除上述 Personal 文件夹。
+旧便携版和独立版各自管理内核。切换前请停止另一版的代理或 TUN，避免冲突。安装不会自动移除已有登录任务。
+
+随附组件
+
+Mihomo v1.19.34 Windows AMD64 v1，未修改官方二进制。源码和 GPLv3 许可见安装目录 licenses。
+https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.34
+https://github.com/MetaCubeX/mihomo/tree/v1.19.34
+Wintun x64 使用原签名 DLL，授权见 licenses\Wintun-LICENSE.txt。
+https://www.wintun.net/
+Microsoft Edge WebView2 运行时及 SDK 与 Tailwind CSS 的许可随相应组件提供。
+https://developer.microsoft.com/microsoft-edge/webview2/
+
+English quick start
+
+This standalone x64 release bundles Mihomo, Wintun, and the WebView2 offline installer. Windows 10 22H2 or Windows 11 supplies .NET Framework 4.8 or later. Import your own trusted HTTPS subscription, YAML proxies list, Base64 data or URI list. Sources can be updated manually. Select a node or use automatic selection, then click Start. System proxy works for proxy-aware apps. For game UDP, choose a UDP-capable node and run as administrator for TUN. Do not run another active TUN at the same time. Stop acceleration to restore the system proxy. Quit via the tray before uninstalling. Uninstall preserves %LOCALAPPDATA%\NetLab\Personal. Subscription addresses use Windows DPAPI, but the local provider files contain credentials in plain text. Do not share them.

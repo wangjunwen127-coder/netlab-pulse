@@ -1,0 +1,33 @@
+# Generated output and local vendor payloads
+*.exe
+*.pdb
+*.tmp
+dist/
+core/
+__pycache__/
+.venv/
+.vs/
+preview-check/
+tests/migration-lib/
+
+# Never publish personal configuration or runtime state
+*.yaml
+*.yml
+*.json
+*.log
+*.db*
+*.key
+*.pem
+*.vbs
+*.env
+*.env.*
+provider-*
+ports.txt
+Personal/
+Backup-*/
+legacy-launchers/
+previews/*
+!previews/v0.2/
+previews/v0.2/*
+!previews/v0.2/home.png
+!previews/v0.2/import.png
